@@ -53,7 +53,7 @@ Roles que combinen operaciones y tecnología:
 
 - 💼 [LinkedIn](https://linkedin.com/in/esteban-diaz-20354369)
 - 📧 esteban.diaz.lopez@mail.com
-- 📍 Alhama de Murcia, España · Disponibilidad inmediata · Remoto OK
+- 📍 España · Disponibilidad inmediata · Remoto OK
 
 ---
 
