@@ -1,4 +1,4 @@
-# ¡Hola! Soy Esteban Díaz López 👋
+# ¡Hola! Soy Esteban Díaz👋
 
 **[🇪🇸 Español](#-español) · [🇬🇧 English](#-english)**
 
